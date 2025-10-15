@@ -1,0 +1,500 @@
+   45  ./heap_runner
+   46  ./heap_runner
+   47  make debug
+   48  ./heap_runner
+   49  make debug
+   50  ./heap_runner
+   51  make debug
+   52  ./heap_runner
+   53  make debug
+   54  ./heap_runner
+   55  make debug
+   56  ./heap_runner
+   57  make debug
+   58  ./heap_runner
+   59  make debug
+   60  python3 driver.py -w1
+   61  git init
+   62  git remote add origin https://github.com/7BeatRice/mm-lab-7BeatRice.git
+   63  git remote set-url origin https://github.com/7BeatRice/mm-lab-7BeatRice.git
+   64  git remote -v
+   65  git add .
+   66  git commit -m "commit :)"
+   67  git push -u origin main
+   68  ls ~/.ssh/id_rsa.pub
+   69  git remote set-url origin git@github.com:7BeatRice/mm-lab-7BeatRice.git
+   70  git push -u origin main
+   71  python3 driver.py -w2
+   72  python3 driver.py -w2
+   73  python3 driver.py -w1
+   74  python3 driver.py -w2
+   75  python3 driver.py -w1
+   76  python3 driver.py -w1
+   77  python3 driver.py -w2
+   78  python3 driver.py -w1
+   79  make clean
+   80  python3 driver.py -w1
+   81  python3 driver.py -w2
+   82  python3 driver.py -w1
+   83  python3 driver.py -w1
+   84  python3 driver.py -w2
+   85  python3 driver.py -w2
+   86  python3 driver.py -w2
+   87  python3 driver.py -w1
+   88  python3 driver.py -w2
+   89  python3 driver.py -w1
+   90  python3 driver.py -w1
+   91  python3 driver.py -w2
+   92  python3 driver.py -w1
+   93  python3 driver.py -w2
+   94  python3 driver.py -w1
+   95  python3 driver.py -w1
+   96  python3 driver.py -w1
+   97  python3 driver.py -w2
+   98  python3 driver.py -w1
+   99  python3 driver.py -w1
+  100  python3 driver.py -w2
+  101  python3 driver.py -w1
+  102  python3 driver.py -w2
+  103  python3 driver.py -w1
+  104  python3 driver.py -w1
+  105  python3 driver.py -w1
+  106  python3 driver.py -w2
+  107  python3 driver.py -w1
+  108  python3 driver.py -w1
+  109  python3 driver.py -w2
+  110  python3 driver.py -w1
+  111  python3 driver.py -w1
+  112  python3 driver.py -w2
+  113  python3 driver.py -w1
+  114  python3 driver.py -w1
+  115  python3 driver.py -w1
+  116  python3 driver.py -w2
+  117  python3 driver.py -w2
+  118  python3 driver.py -w2
+  119  python3 driver.py -w1
+  120  python3 driver.py -w2
+  121  python3 driver.py -w2
+  122  python3 driver.py -w2
+  123  python3 driver.py -w2
+  124  python3 driver.py -w2
+  125  python3 driver.py -w1
+  126  python3 driver.py -w2
+  127  python3 driver.py -w1
+  128  python3 driver.py -w2
+  129  python3 driver.py -w1
+  130  python3 driver.py -w2
+  131  python3 driver.py -w2
+  132  python3 driver.py -w2
+  133  python3 driver.py -w1
+  134  python3 driver.py -w2
+  135  python3 driver.py -w1
+  136  python3 driver.py -w1
+  137  clear
+  138  python3 driver.py -w1
+  139  clear
+  140  python3 driver.py -w1
+  141  python3 driver.py -w1
+  142  clear
+  143  python3 driver.py -w1
+  144  python3 driver.py -w2
+  145  python3 driver.py -w2
+  146  python3 driver.py -w2
+  147  python3 driver.py -w2
+  148  python3 driver.py -w2
+  149  python3 driver.py -w2
+  150  python3 driver.py -w2
+  151  python3 driver.py -w1
+  152  python3 driver.py -w2
+  153  python3 driver.py -w1
+  154  python3 driver.py -w1
+  155  clear
+  156  python3 driver.py -w1
+  157  python3 driver.py -w1
+  158  python3 driver.py -w1
+  159  python3 driver.py -w1
+  160  python3 driver.py -w1
+  161  python3 driver.py -w1
+  162  python3 driver.py -w1
+  163  python3 driver.py -w1
+  164  python3 driver.py traces/week1/short1-bal.rep
+  165  python3 driver.py -w1
+  166  python3 driver.py -w1
+  167  python3 driver.py -w2
+  168  python3 driver.py -w2
+  169  python3 driver.py -w1
+  170  python3 driver.py -w1
+  171  python3 driver.py -w2
+  172  git add .
+  173  git push origin main
+  174  git init
+  175  version
+  176  git status
+  177  git add .
+  178  git commit -m "checking"
+  179  git push
+  180  ./runner -h
+  181  ./runner -r traces/week1
+  182   python3 driver.py -w1.
+  183   python3 driver.py -w1
+  184   python3 driver.py -w2
+  185   python3 driver.py -w2
+  186   python3 driver.py -w2
+  187   python3 driver.py -w2
+  188   python3 driver.py -w2
+  189   python3 driver.py -w2
+  190   python3 driver.py -w2
+  191   python3 driver.py -w2
+  192   python3 driver.py -w2
+  193   python3 driver.py -w2
+  194   python3 driver.py -w2
+  195   python3 driver.py -w2
+  196  git init
+  197  git add .
+  198  git commit -m "update"
+  199  git add
+  200  git push
+  201   python3 driver.py -w2
+  202  clear
+  203   python3 driver.py -w2
+  204   python3 driver.py -w2
+  205   python3 driver.py -w2
+  206  gcc -g -Wall -o umalloc_test umalloc.c csbrk.c check_heap.c test_driver.c
+  207  gcc -g -Wall -o umalloc_test umalloc.c csbrk.c check_heap.c driver.py
+  208  gcc -g -Wall -o umalloc_test umalloc.c csbrk.c check_heap.c 
+  209  gcc -g -Wall -o umalloc_test umalloc.c csbrk.o  check_heap.c 
+  210  gdb clean
+  211  gdb ./heap_runner
+  212  gdb ./runner
+  213   python3 driver.py -w2
+  214  ls -l
+  215  gdb ./runner
+  216  gdb make debug
+  217  gdb make all
+  218  gdb runner
+  219  gdb runner
+  220  gdb runner
+  221  python3 driver.py -w2
+  222  python3 driver.py -w2
+  223  python3 driver.py -w2
+  224  python3 driver.py -w2
+  225  python3 driver.py -w2
+  226  python3 driver.py -w2
+  227  python3 driver.py -w2
+  228  python3 driver.py -w2
+  229  python3 driver.py -w2
+  230  python3 driver.py -w2
+  231  python3 driver.py -w2
+  232  python3 driver.py -w2
+  233  python3 driver.py -w2
+  234  python3 driver.py -w2
+  235  python3 driver.py -w2
+  236  python3 driver.py -w2
+  237  python3 driver.py -w2
+  238  python3 driver.py -w2
+  239  python3 driver.py -w2
+  240  git fetch origin
+  241  git checkout update
+  242  git checkout <commit-hash>
+  243  git checkout origin/main
+  244  git reset --hard origin/main
+  245   python3 driver.py -w2
+  246   python3 driver.py -w2
+  247   python3 driver.py -w2
+  248   python3 driver.py -w2
+  249   python3 driver.py -w2
+  250   python3 driver.py -w2
+  251   python3 driver.py -w2
+  252   python3 driver.py -w2
+  253      git fetch origin
+  254     git checkout origin/main
+  255   python3 driver.py -w2
+  256   python3 driver.py -w2
+  257   python3 driver.py -w2
+  258   python3 driver.py -w2
+  259   python3 driver.py -w2
+  260   python3 driver.py -w2
+  261   python3 driver.py -w2
+  262   python3 driver.py -w2
+  263   python3 driver.py -w2
+  264   python3 driver.py -w2
+  265   python3 driver.py -w2
+  266   python3 driver.py -w2
+  267  gdb runner
+  268  gdb runner
+  269   python3 driver.py -w2
+  270   python3 driver.py -w2
+  271   python3 driver.py -w2
+  272   python3 driver.py -w2
+  273   python3 driver.py -w2
+  274   python3 driver.py -w2
+  275   python3 driver.py -w2
+  276   python3 driver.py -w2
+  277   python3 driver.py -w2
+  278   python3 driver.py -w2
+  279   python3 driver.py -w2
+  280   python3 driver.py -w2
+  281   python3 driver.py -w2
+  282  make debug
+  283  gdb runner
+  284  make clean
+  285  make debug
+  286  gdb runner
+  287  make clean
+  288  make debug
+  289  gdb runner
+  290  make clean
+  291  make all
+  292  gdb runner
+  293  make clean
+  294  make clean
+  295  make clean
+  296  make clean
+  297  make clean
+  298  make all
+  299  gdb runner
+  300  make clean
+  301  make all
+  302  nm runner | grep umalloc
+  303  make clean
+  304  make all
+  305  make all
+  306  gdb runner
+  307  make clean
+  308  make clear
+  309  clean
+  310  make clean
+  311  make debug
+  312  gdb runner
+  313  python3 drive
+  314  python3 driver.py -w2
+  315  gdb
+  316  make clean
+  317  make debug
+  318  gdb runner
+  319  gdb runner
+  320  python3 driver.py -w2
+  321  python3 driver.py -w2
+  322  make clean
+  323  make debug
+  324  gdb runner
+  325  make clean
+  326  make debug
+  327  gdb runner
+  328  make clean
+  329  make new
+  330  make debug
+  331  gdb runner
+  332  make clean
+  333  python3 driver.py -w1
+  334  python3 driver.py -w1
+  335  python3 driver.py -w1
+  336  python3 driver.py -w2
+  337  python3 driv
+  338  python3 driver.py -w1
+  339  python3 driver.py -w1
+  340  python3 driver.py -w2
+  341  git init
+  342  git add .
+  343  git push
+  344  git push origin
+  345  git init
+  346  git add .
+  347  git commit -progress
+  348  git commit -m "progress"
+  349  git push origin
+  350  git push origin/main
+  351  git push -u  origin/main
+  352  git push -u  origin/main
+  353  git push origin HEAD:main
+  354  python3 driver.py -w2
+  355  python3 driver.py -w2
+  356  python3 driver.py -w2
+  357  python3 driver.py -w2
+  358  python3 driver.py -w2
+  359  python3 driver.py -w2
+  360  python3 driver.py -w2
+  361  git init
+  362  git add .
+  363  git commit -m "more progress"
+  364  git push origin/main
+  365  git push HEAD:main
+  366  git push HEAD:origin/main
+  367  git push origin HEAD
+  368  git push 
+  369  git push HEAD:main
+  370  git push HEAD:origin
+  371  git pusb
+  372  git push
+  373  git push origin HEAD:main
+  374  clear
+  375  python3 driver.py -w2
+  376  python3 driver.py -w2
+  377  python3 driver.py -w2
+  378  python3 driver.py -w2
+  379  python3 driver.py -w2
+  380  ./runner -r traces/week2/basic/coalescing-bal.rep
+  381  ./runner -r traces/week2/basic/coalescing-bal.rep
+  382  ./runner -r traces/week2/basic/coalescing-bal.rep
+  383  ./runner -r traces/week2/basic/coalescing-bal.rep
+  384  make clean
+  385  ./runner -r traces/week2/basic/coalescing-bal.rep
+  386  runner -r traces/week2/basic/coalescing-bal.rep
+  387  runner.c \ -r traces/week2/basic/coalescing-bal.rep
+  388  runner.c  -r traces/week2/basic/coalescing-bal.rep
+  389  python3 driver.py -r traces/week2/basic/coalescing-bal.rep
+  390  python3 driver.py -h  traces/week2/basic/coalescing-bal.rep
+  391  python3 driver.py -traces/week2/basic/coalescing-bal.rep
+  392  python3 driver.py -w2
+  393  python3 driver.py -w2
+  394  python3 driver.py -w2
+  395  python3 driver.py -w2
+  396  git init
+  397  git add .
+  398  git commit -m "over85"
+  399  git push HEAD:main
+  400  git push head:main
+  401  git push Head:main
+  402  git push origin HEAD:main
+  403  python3 driver.py -w2
+  404  git add .
+  405  git init
+  406  git add .
+  407  git commit - "lala"
+  408  git commit -m "lala"
+  409  git push origin HEAD:main
+  410  python3 driver.py -w2
+  411  python3 driver.py -w2
+  412  git init
+  413  git add .
+  414  git commit -m "lalal"
+  415  git push origin HEAD:main
+  416  python3 driver.py -w2
+  417  python3 driver.py -w2
+  418  python3 driver.py -w2
+  419  python3 driver.py -w2
+  420  python3 driver.py -w2
+  421  python3 driver.py -w2
+  422  git init
+  423  python3 driver.py -w2
+  424  python3 driver.py -w2
+  425  python3 driver.py -w2
+  426  python3 driver.py -w2
+  427  git init
+  428  git add .
+  429  git commit -m "yup"
+  430  git push origin HEAD:main
+  431  python3 driver.py -w2
+  432  python3 driver.py -w2
+  433  git init
+  434  git add .
+  435  git commit -m "hi"
+  436  git push origin HEAD:main
+  437  python3 driver.py -w2
+  438  python3 driver.py -w2
+  439  python3 driver.py -w2
+  440  python3 driver.py -w2
+  441  python3 driver.py -w2
+  442  python3 driver.py -w2
+  443  python3 driver.py -w2
+  444  python3 driver.py -w2
+  445  python3 driver.py -w2
+  446  python3 driver.py -w2
+  447  git add .
+  448  git commit -m "soMuch"
+  449  git push origin HEAD:main
+  450  python3 driver.py -w2
+  451  python3 driver.py -w2
+  452  python3 driver.py -w2
+  453  python3 driver.py -w2
+  454  python3 driver.py -w2
+  455  ./runner -r traces/week2/basic/coalescing-bal.rep
+  456  ./runner -r traces/week2/basic/coalescing-bal.rep
+  457  python3 driver.py -w2
+  458  python3 driver.py -w2
+  459  python3 driver.py -w2
+  460  ./runner -r umalloc.c
+  461  ./runner -r traces/week2/basic/coalescing-bal.rep
+  462  python3 driver.py -w2
+  463  python3 driver.py -w2
+  464  python3 driver.py -w2
+  465  python3 driver.py -w2
+  466  python3 driver.py -w2
+  467  python3 driver.py -w2
+  468  python3 driver.py -w2
+  469  python3 driver.py -w2
+  470  git init
+  471  int add .
+  472  git init
+  473  git  add .
+  474  git commit -m "hope"
+  475  git push origin Head:main
+  476  git push origin HEAD:main
+  477  python3 driver.py -w2
+  478  python3 driver.py -w2
+  479  python3 driver.py -w2
+  480  git init
+  481  git add .
+  482  git commit -m "sigh"
+  483  python3 driver.py -w2
+  484  git add.
+  485  git add .
+  486  git commit -m "tired"
+  487  git push
+  488  git push origin HEAD:main
+  489  git push origin HEAD:main
+  490  python3 driver.py -w2
+  491  pwd
+  492  cd ..
+  493  pwd
+  494  cd ..
+  495  pwd
+  496  pwd
+  497  cd mastery-version-a-master/
+  498  make file
+  499  make
+  500  make check
+  501  make debug
+  502  run testcases/basic_add.s
+  503  run testcases/basic_add.s 
+  504  make clean
+  505  make debug
+  506  run testcases/basic_add.s 
+  507  gdb https://archive.org/details/stewart-j.-clegg-d.-watson-s.-calculus.-early-transcendentals-9ed-2020/page/n9/mode/2up
+  508  make clean
+  509  make debug
+  510  gdb mini_c
+  511  make clean
+  512  make debug
+  513  gdb mini_ci
+  514  vlear
+  515  clear
+  516  make clean
+  517  make debug
+  518  gdb mini_ci
+  519  make 
+  520  run ./mini_ci testcases/err_ops.s
+  521   ./mini_ci testcases/err_ops.s
+  522  make clean
+  523  make gdb
+  524  make debug
+  525  gdb mini_ci
+  526  make clean 
+  527  make debug
+  528  run testcases/err_ops.s
+  529  gdb mini_ci
+  530  ./mini_ci_testcases/err_ops.s
+  531  ./mini_ci/testcases/err_ops.s
+  532  ./mini_ci/ testcases/err_ops.s
+  533  ./mini_ci  testcases/err_ops.s
+  534  ./mini_ci  testcases/err_ops2.s
+  535  make clean
+  536  make debug
+  537  gdb mini_ci
+  538  history
+  539  history -a
+  540  ls
+  541  history | grep "2025-10-15"
+  542  history
+  543  history | grep "2025-10-14"
+  544  history > shell_log.txt
